@@ -1,0 +1,21 @@
+{
+  "id": "D1",
+  "title": "Commutator Algebra: Rotated Spin Operators",
+  "difficulty": "hard",
+  "category": "derivation_symbolic",
+  "prompt": "Compute the commutator [σ_z, B(θ)] where B(θ) = cos(θ)σ_x + sin(θ)σ_y is a rotated spin operator.\n\n**Question:** What is the symbolic form of this commutator?\n\n**Choices:**\n\nA) 2[cos(θ)σ_x + sin(θ)σ_y]\n\nB) 2i[cos(θ)σ_y - sin(θ)σ_x]\n\nC) Zero\n\nD) 2i[sin(θ)σ_x + cos(θ)σ_y]\n\nProvide your final answer as a single letter (A, B, C, or D).",
+  "ground_truth": {
+    "correct_answer": "B",
+    "explanation": "Using Pauli commutation relations [σ_z, σ_x] = 2iσ_y and [σ_z, σ_y] = -2iσ_x: [σ_z, B(θ)] = cos(θ)[σ_z, σ_x] + sin(θ)[σ_z, σ_y] = 2i[cos(θ)σ_y - sin(θ)σ_x]. This non-zero commutator shows B(θ) doesn't commute with σ_z.",
+    "distractors": [
+      "Option A misses the imaginary unit i",
+      "Option C is wrong - Pauli matrices in different directions don't commute",
+      "Option D has incorrect sign and trigonometric terms"
+    ],
+    "key_concepts": [
+      "Pauli_commutation_relations",
+      "SU(2)_algebra",
+      "linearity_of_commutator"
+    ]
+  }
+}

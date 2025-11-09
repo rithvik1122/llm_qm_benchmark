@@ -1,0 +1,29 @@
+{
+  "id": "N5",
+  "title": "Quantum Metrology: Fisher Information Subtleties",
+  "difficulty": "very_hard",
+  "category": "novel_symbolic_reasoning",
+  "prompt": "The quantum Fisher information (QFI) for estimating parameter θ in state ρ(θ) is:\n\nF_Q(θ) = Tr[ρ L²] where L is the symmetric logarithmic derivative: (∂ρ/∂θ) = (Lρ + ρL)/2\n\nFor a pure state |ψ(θ)⟩, this simplifies to: F_Q = 4(⟨∂_θψ|∂_θψ⟩ - |⟨∂_θψ|ψ⟩|²)\n\n**Question:** Consider measuring a phase shift θ on n qubits in state |ψ⟩ = |+⟩^⊗n = (|0⟩+|1⟩)^⊗n/√2^n under Hamiltonian H = Σᵢ σᵢᶻ. What is the scaling of optimal precision Δθ?\n\n**Choices:**\n\nA) Δθ ~ 1/√n (standard quantum limit) because each qubit provides independent information\n\nB) Δθ ~ 1/n (Heisenberg limit) because the QFI scales as F_Q ~ n², achievable by entangled states like GHZ\n\nC) Δθ ~ 1/n (Heisenberg limit) but NOT achievable with |+⟩^⊗n; this state only achieves SQL. Entangled states needed for Heisenberg scaling\n\nD) Δθ ~ 1/n² because the Fisher information for product states scales super-linearly with n when all qubits are measured simultaneously\n\nAnalyze the quantum Fisher information for the given state and Hamiltonian, considering entanglement requirements. Then provide your final answer as a single letter (A, B, C, or D).",
+  "ground_truth": {
+    "correct_answer": "C",
+    "explanation": "This is a subtle trap about QFI vs achievability. For the product state |+⟩^⊗n under H = Σσᶻ, each qubit evolves as |+⟩ → (|0⟩ + e^(iθ)|1⟩)/√2. The quantum Fisher information F_Q does scale as n, suggesting Δθ ~ 1/n. However, no measurement on |+⟩^⊗n can actually achieve this bound! The QFI for this state-Hamiltonian pair only reaches SQL (Δθ ~ 1/√n) because the information is not coherently combined. To achieve Heisenberg limit (Δθ ~ 1/n), you need entangled states like GHZ: (|0⟩^⊗n + |1⟩^⊗n)/√2. Option B confuses QFI scaling with achievability. Option A is correct for typical measurements but misses that QFI predicts better. Option D is wrong on scaling.",
+    "distractors": [
+      "Option A: standard limit, correct for this state but incomplete reasoning",
+      "Option B: confuses QFI scaling with measurement achievability",
+      "Option D: incorrect scaling claim"
+    ],
+    "key_concepts": [
+      "quantum_Fisher_information",
+      "Heisenberg_limit",
+      "standard_quantum_limit",
+      "entanglement_enhanced_metrology",
+      "QFI_vs_achievable_precision"
+    ],
+    "common_errors": [
+      "confusing_QFI_with_achievable_precision",
+      "not_distinguishing_product_vs_entangled_states",
+      "missing_measurement_limitations"
+    ],
+    "novelty": "Subtle aspects of quantum metrology from 2000s-2010s research, not standard textbook material"
+  }
+}

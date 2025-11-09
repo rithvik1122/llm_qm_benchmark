@@ -1,0 +1,28 @@
+{
+  "id": "N3",
+  "title": "Resource Theory: Catalytic Coherence Conversion",
+  "difficulty": "very_hard",
+  "category": "novel_symbolic_reasoning",
+  "prompt": "In quantum resource theories, the l₁-norm of coherence for a density matrix ρ is defined as:\n\nC_l₁(ρ) = Σᵢ≠ⱼ |ρᵢⱼ|\n\n(the sum of absolute values of all off-diagonal elements).\n\nConsider these two states in a 2-level system:\n\nρ = (1/2)|0⟩⟨0| + (1/2)|1⟩⟨1|  (diagonal, incoherent)\nσ = (1/2)|0⟩⟨0| + (1/2)|1⟩⟨1| + (1/4)(|0⟩⟨1| + |1⟩⟨0|)  (has coherence)\n\nMatrix forms: ρ = [[1/2, 0], [0, 1/2]],  σ = [[1/2, 1/4], [1/4, 1/2]]\n\n**Question:** What is C_l₁(σ), and can the transformation ρ → σ be achieved under incoherent operations (IO)?\n\n**Choices:**\n\nA) C_l₁(σ) = 1/4; transformation impossible because C_l₁ is a strict monotone under IO and C_l₁(ρ) = 0 < C_l₁(σ)\n\nB) C_l₁(σ) = 1/2; transformation impossible because C_l₁ is a strict monotone under IO and C_l₁(ρ) = 0 < C_l₁(σ)\n\nC) C_l₁(σ) = 1/2; transformation possible because IO can create coherence through off-diagonal operations\n\nD) C_l₁(σ) = 1; transformation analysis requires checking eigenvalue majorization, not just C_l₁\n\nCalculate C_l₁(σ) precisely, then apply resource theory principles. Provide your final answer as a single letter (A, B, C, or D).",
+  "ground_truth": {
+    "correct_answer": "B",
+    "explanation": "Calculate: C_l₁(σ) = |σ₀₁| + |σ₁₀| = |1/4| + |1/4| = 1/2. The l₁-norm of coherence is a proven coherence monotone - it cannot increase under incoherent operations (IO). Since ρ is diagonal (C_l₁(ρ) = 0) and σ has coherence (C_l₁(σ) = 1/2), the transformation ρ → σ would require increasing coherence from 0 to 1/2. This is impossible under IO because IO operations cannot create coherence - they can only maintain or destroy it. This makes C_l₁ a valid resource quantifier. Option A has incorrect arithmetic (1/4 vs 1/2 - forgot both off-diagonals). Option C incorrectly claims IO can create coherence (they cannot by definition). Option D has wrong C_l₁ value and introduces irrelevant majorization.",
+    "distractors": [
+      "Option A: arithmetic error (sum both off-diagonals: |1/4| + |1/4| = 1/2, not 1/4)",
+      "Option C: violates the definition of incoherent operations (IO cannot create coherence)",
+      "Option D: wrong calculation and introduces unnecessary complication"
+    ],
+    "key_concepts": [
+      "resource_theory_of_coherence",
+      "l1_norm_coherence_measure",
+      "catalytic_coherence_conversion",
+      "monotone_constraints"
+    ],
+    "common_errors": [
+      "incorrect_coherence_calculation",
+      "not_knowing_catalytic_operations_can_bypass_monotones",
+      "confusing_strict_and_catalytic_monotonicity"
+    ],
+    "novelty": "Resource theories of coherence developed in 2010s, catalytic aspects are cutting-edge"
+  }
+}

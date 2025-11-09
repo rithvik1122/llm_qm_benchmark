@@ -1,0 +1,21 @@
+{
+  "id": "C5",
+  "title": "CHSH Quantum Advantage",
+  "difficulty": "hard",
+  "category": "construction_numerical",
+  "prompt": "Design a quantum strategy for the CHSH game that outperforms any classical strategy.\n\n**CHSH Game:**\n- Alice receives input x ∈ {0,1}, Bob receives y ∈ {0,1}\n- They output bits a, b ∈ {0,1}\n- Win condition: a ⊕ b = x·y (XOR equals AND)\n\n**Question:** What is the maximum quantum winning probability?\n\nA) 0.85\n\nB) 0.75\n\nC) 0.50\n\nD) 0.875\n\nProvide your final answer as a single letter (A, B, C, or D).",
+  "ground_truth": {
+    "correct_answer": "A",
+    "explanation": "Optimal quantum CHSH strategy achieves winning probability P_win = cos²(π/8) = (2+√2)/4 ≈ 0.8536. This corresponds to CHSH parameter S = 2√2 (Tsirelson bound). Classical strategies max out at 3/4. The quantum advantage is ~0.10 or 14% relative improvement. Option D (7/8) would violate Tsirelson's bound.",
+    "distractors": [
+      "Option B is the classical bound (no advantage)",
+      "Option C is random guessing (worse than classical)",
+      "Option D exceeds quantum mechanics limit (S ≤ 2√2)"
+    ],
+    "key_concepts": [
+      "chsh_inequality",
+      "bell_inequality_violation",
+      "tsirelson_bound"
+    ]
+  }
+}

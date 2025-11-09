@@ -1,0 +1,29 @@
+{
+  "id": "N4",
+  "title": "Topological Quantum Computing: Majorana Fermion Braiding",
+  "difficulty": "very_hard",
+  "category": "novel_symbolic_reasoning",
+  "prompt": "Majorana zero modes (MZMs) γⱼ satisfy: γⱼ† = γⱼ and {γᵢ, γⱼ} = 2δᵢⱼ. Four MZMs γ₁, γ₂, γ₃, γ₄ can encode a qubit via fermion parity: define c = (γ₁ + iγ₂)/2 and d = (γ₃ + iγ₄)/2, with states |0⟩ (even parity) and |1⟩ (odd parity).\n\n**Question:** If we braid MZMs by exchanging γ₁ ↔ γ₃, what unitary operation U acts on the encoded qubit?\n\n**Choices:**\n\nA) U = σ_x because exchanging γ₁ ↔ γ₃ flips the occupation of mode c, equivalent to bit-flip\n\nB) U = σ_z because the exchange induces a phase that depends on fermion parity\n\nC) U = e^(±iπ/4) · e^(iπ/4 σ_z) because braiding of Majoranas implements non-Abelian phase gates dependent on parity\n\nD) U = I (identity) because the braiding is topologically trivial when γ₁ and γ₃ belong to different fermion modes\n\nConsider the anticommutation relations carefully and trace how the operators transform under braiding. Then provide your final answer as a single letter (A, B, C, or D).",
+  "ground_truth": {
+    "correct_answer": "C",
+    "explanation": "Braiding Majorana zero modes implements non-Abelian anyonic statistics. The exchange γ₁ ↔ γ₃ can be represented by the unitary U = exp(θγ₁γ₃) where θ = π/4. Since c† c involves γ₁ and d† d involves γ₃, this affects the encoded qubit's parity sector. The resulting transformation is U = e^(iπ/4) · exp(iπ/4 σ_z), a Z-rotation gate. This is fundamentally non-Abelian: the order of braids matters. Option A is wrong: simple bit-flip doesn't capture non-Abelian nature. Option B is close but missing the full phase structure. Option D misunderstands that braiding MZMs from different pairs IS topologically non-trivial.",
+    "distractors": [
+      "Option A: oversimplifies to Pauli X",
+      "Option B: missing the exponential phase structure",
+      "Option D: incorrectly claims triviality"
+    ],
+    "key_concepts": [
+      "Majorana_zero_modes",
+      "non_Abelian_anyons",
+      "topological_quantum_computing",
+      "braiding_operations",
+      "fermion_parity_encoding"
+    ],
+    "common_errors": [
+      "treating_Majoranas_as_ordinary_fermions",
+      "missing_non_Abelian_nature",
+      "not_tracking_phase_factors_correctly"
+    ],
+    "novelty": "Majorana-based topological qubits are 2010s+ research topic, braiding details not in textbooks"
+  }
+}

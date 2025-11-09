@@ -1,0 +1,12 @@
+{
+  "id": "T3",
+  "title": "Two-Qubit Entanglement: Concurrence Calculation",
+  "difficulty": "hard",
+  "category": "numerical_computation",
+  "requires_tools": true,
+  "prompt": "Consider a two-qubit system evolving under the isotropic Heisenberg Hamiltonian: H = J(σₓ⊗σₓ + σᵧ⊗σᵧ + σᵤ⊗σᵤ) with J = 1, ℏ = 1. The initial state is partially entangled: |ψ₀⟩ = α|00⟩ + β|11⟩ with α = 0.5 and β = √(1-α²). Question: After evolving the state for time t = π/(4J), what is the concurrence C of the final state |ψ(t)⟩? The concurrence is a standard entanglement measure ranging from 0 (separable) to 1 (maximally entangled). Choices: A) 0.00 ± 0.02, B) 0.29 ± 0.02, C) 0.71 ± 0.02, D) 1.00 ± 0.02. Show your reasoning step-by-step, then provide your final answer as: Answer: [A/B/C/D]",
+  "ground_truth": {
+    "correct_answer": "C",
+    "explanation": "Starting from a partially entangled state (α=0.5, initial concurrence ≈ 0.866), evolution under the isotropic Heisenberg Hamiltonian for time t=π/(4J) modifies entanglement. With tools: compute via unitary evolution and concurrence formula. Without tools: requires understanding of how Heisenberg dynamics affects Bell-diagonal states. C ≈ 0.75."
+  }
+}

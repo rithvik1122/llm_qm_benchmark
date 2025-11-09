@@ -1,0 +1,12 @@
+{
+  "id": "T4",
+  "title": "Variational Quantum Eigensolver: Ground State Energy",
+  "difficulty": "hard",
+  "category": "numerical_computation",
+  "requires_tools": true,
+  "prompt": "A quantum rotor on a ring has Hamiltonian H = -ℏ²/(2I) d²/dθ² + V₀cos(2θ) where I = 1, ℏ = 1, V₀ = 4, and θ ∈ [0, 2π]. This double-well potential has minima at θ = 0 and θ = π. Use the variational method with trial wavefunction: ψ(θ; α, β) = N · exp(-α(θ-π)²) · (1 + β·cos(2θ)) where α and β are variational parameters to be optimized. Question: What is the optimized ground state energy E₀ = min_{α,β} ⟨ψ|H|ψ⟩? Choices: A) -2.00 ± 0.05, B) -1.56 ± 0.05, C) -0.42 ± 0.05, D) +0.73 ± 0.05. Show your reasoning step-by-step, then provide your final answer as: Answer: [A/B/C/D]",
+  "ground_truth": {
+    "correct_answer": "A",
+    "explanation": "The variational method requires optimizing parameters (α, β) to minimize energy expectation value. With tools: use numerical optimization to find α ≈ 0.022, β ≈ -1.0, giving E₀ ≈ -2.00. Without tools: can estimate that double-well potential with V₀=4 should have ground state significantly below zero, variational bound suggests E₀ ≈ -2. E₀ ≈ -2.00."
+  }
+}

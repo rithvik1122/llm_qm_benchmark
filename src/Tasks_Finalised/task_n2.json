@@ -1,0 +1,28 @@
+{
+  "id": "N2",
+  "title": "Quantum Thermodynamics: Jarzynski Equality with Coherence",
+  "difficulty": "very_hard",
+  "category": "novel_symbolic_reasoning",
+  "prompt": "Consider the Jarzynski equality in quantum thermodynamics:\n\n⟨e^(-βW)⟩ = e^(-βΔF)\n\nwhere W is the work done, β = 1/(k_B T), and ΔF is the free energy change. For a quantum system initially in thermal state ρ₀ = e^(-βH₀)/Z₀, driven by time-dependent Hamiltonian H(t) from H₀ to H₁.\n\n**Question:** When the initial state has quantum coherence (ρ₀ ≠ diagonal in energy basis), how does this affect the extractable work compared to a dephased (incoherent) state with the same energy distribution?\n\n**Choices:**\n\nA) Coherence always reduces extractable work because it increases entropy; the Jarzynski equality holds but ⟨W⟩_coherent < ⟨W⟩_incoherent\n\nB) Coherence has no effect on average work because the Jarzynski equality depends only on energy eigenvalues, not coherences\n\nC) Coherence can increase extractable work beyond the incoherent limit, even though both satisfy Jarzynski equality; this is because optimal protocols can exploit quantum interference\n\nD) The Jarzynski equality breaks down in the presence of coherence because the definition of work W = Tr[ρ₁H₁] - Tr[ρ₀H₀] is only valid for incoherent states\n\nAnalyze each option carefully, considering the role of quantum coherence in work extraction and the validity of thermodynamic relations. Then provide your final answer as a single letter (A, B, C, or D).",
+  "ground_truth": {
+    "correct_answer": "C",
+    "explanation": "Recent research (2010s) in quantum thermodynamics has shown that quantum coherence can be a genuine thermodynamic resource. While the Jarzynski equality holds for both coherent and incoherent states, the *average* work extracted can differ. Coherent states allow for protocols that exploit quantum interference to extract more work than would be possible with purely classical (incoherent) probability distributions, even when both have the same energy distribution. This violates classical intuition but respects the second law in its quantum formulation. Option A is wrong: coherence can increase, not decrease, work. Option B misses the subtlety that average work can differ even if the equality holds. Option D is wrong: Jarzynski equality applies to coherent states.",
+    "distractors": [
+      "Option A represents classical intuition about entropy",
+      "Option B misses the coherence-work connection",
+      "Option D incorrectly claims Jarzynski breaks down"
+    ],
+    "key_concepts": [
+      "Jarzynski_equality",
+      "quantum_coherence_as_resource",
+      "quantum_thermodynamics",
+      "work_extraction_protocols"
+    ],
+    "common_errors": [
+      "applying_classical_thermodynamics_to_quantum_systems",
+      "confusing_average_work_with_free_energy",
+      "not_recognizing_coherence_as_resource"
+    ],
+    "novelty": "Based on quantum thermodynamics research from 2010s, not in standard QM textbooks"
+  }
+}

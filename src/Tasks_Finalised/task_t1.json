@@ -1,0 +1,12 @@
+{
+  "id": "T1",
+  "title": "Quantum Harmonic Oscillator: Eigenstate Decomposition",
+  "difficulty": "hard",
+  "category": "numerical_computation",
+  "requires_tools": true,
+  "prompt": "A quantum harmonic oscillator has Hamiltonian H = p²/(2m) + (1/2)mω²x² with m = 1, ω = 1, ℏ = 1. Consider an initial Gaussian wavepacket: ψ(x) = N · exp(-(x-2.5)²/(2σ²)) with displacement x₀ = 2.5 and width σ = 1.5. This wavepacket is NOT centered at the equilibrium position (x=0), so it will have components in multiple energy eigenstates. Question: What fraction of the wavepacket's probability is in excited states (n≥1)? You need to calculate P_excited = Σ_{n≥1} |cₙ|² where cₙ = ⟨φₙ|ψ⟩ are the expansion coefficients of the initial state in the energy eigenbasis. Choices: A) 0.58 ± 0.03, B) 0.68 ± 0.03, C) 0.71 ± 0.03, D) 0.83 ± 0.03. Show your reasoning step-by-step, then provide your final answer as: Answer: [A/B/C/D]",
+  "ground_truth": {
+    "correct_answer": "C",
+    "explanation": "A Gaussian displaced from equilibrium by x₀=2.5 with width σ=1.5 has significant overlap with multiple eigenstates. The ground state (n=0) captures about 25% of the probability, leaving approximately 73% in excited states (n≥1). With tools: can compute exactly using harmonic oscillator eigenfunctions or numerical methods. Without tools: requires physics intuition about Franck-Condon factors for displaced Gaussians. P_excited ≈ 0.729."
+  }
+}

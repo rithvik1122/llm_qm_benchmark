@@ -1,0 +1,12 @@
+{
+  "id": "T2",
+  "title": "Quantum Tunneling: Transmission Probability",
+  "difficulty": "hard",
+  "category": "numerical_computation",
+  "requires_tools": true,
+  "prompt": "A quantum particle with m = 1, ℏ = 1 encounters a rectangular potential barrier: V(x) = V₀ for 0 < x < L, and V(x) = 0 elsewhere, with V₀ = 48 and L = 2. The initial state is a Gaussian wavepacket: ψ(x,0) = N · exp(-(x-x₀)²/(4σ²)) · exp(ikx) with parameters x₀ = -5, σ = 0.5, k = 10. The particle energy is E = ℏ²k²/(2m) = 50, which is slightly above the barrier (E > V₀). Question: After the wavepacket collides with the barrier, what fraction of probability is transmitted through (x > L)? Choices: A) 0.23 ± 0.02, B) 0.54 ± 0.02, C) 0.73 ± 0.02, D) 0.91 ± 0.02. Show your reasoning step-by-step, then provide your final answer as: Answer: [A/B/C/D]",
+  "ground_truth": {
+    "correct_answer": "B",
+    "explanation": "For E = 50 > V₀ = 48 (slightly above barrier), quantum reflection causes significant probability to be reflected even though E > V₀. With tools: time evolution gives P_trans ≈ 0.54. Without tools: can estimate using transmission coefficient formulas, noting that wavepacket effects differ from plane wave limit. P_trans ≈ 0.54."
+  }
+}

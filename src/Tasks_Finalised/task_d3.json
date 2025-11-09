@@ -1,0 +1,21 @@
+{
+  "id": "D3",
+  "title": "Unitary Basis Transformations",
+  "difficulty": "hard",
+  "category": "derivation_symbolic",
+  "prompt": "Find a unitary operator U such that U†σ_zU = σ_x, i.e., U transforms the σ_z operator into σ_x.\n\n**Question:** Which of the following matrices achieves this transformation?\n\nA) U = (1/√2)[[1, 1], [1, -1]]\n\nB) U = [[1, 0], [0, i]]\n\nC) U = [[0, 1], [1, 0]]\n\nD) U = (1/√2)[[1, -i], [-i, 1]]\n\nProvide your final answer as a single letter (A, B, C, or D).",
+  "ground_truth": {
+    "correct_answer": "A",
+    "explanation": "The Hadamard gate H = (1/√2)[[1, 1], [1, -1]] satisfies H†σ_zH = σ_x. This can be verified by direct matrix multiplication. The Hadamard creates a π/2 rotation about the axis (X+Z)/√2, which maps Z→X. Other options are unitary but don't achieve the required transformation.",
+    "distractors": [
+      "Option B is a phase gate that doesn't rotate between X and Z",
+      "Option C is Pauli X which gives U†σ_zU = -σ_z",
+      "Option D has improper matrix structure"
+    ],
+    "key_concepts": [
+      "unitary_transformations",
+      "hadamard_gate",
+      "basis_rotations"
+    ]
+  }
+}

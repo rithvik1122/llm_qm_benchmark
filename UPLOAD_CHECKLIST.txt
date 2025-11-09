@@ -1,0 +1,41 @@
+GitHub Upload Checklist
+=======================
+
+Ready to upload! The github_release/ folder contains:
+
+✓ README.md - Complete documentation
+✓ requirements.txt - Python dependencies
+✓ run_comprehensive_evaluation.py - Baseline evaluation script (reasoning only)
+✓ run_tool_enabled_evaluation.py - Tool-augmented evaluation script (code execution)
+
+✓ src/Tasks_Finalised/ - 20 task JSON files
+  - task_d1.json through task_d5.json (Derivations)
+  - task_c1.json through task_c5.json (Creative)
+  - task_n1.json through task_n5.json (Novel)
+  - task_t1.json through task_t5.json (Numerical)
+
+✓ src/verifier/ - Verification system (4 files)
+  - dispatcher.py (routes to verifiers)
+  - verify_cd_mcq_tasks.py (C & D verifiers)
+  - verify_novel_tasks.py (N verifiers)
+  - verify_numerical_tasks.py (T verifiers)
+
+✓ results/v_final1_comprehensive_3runs_20251106_152758.csv
+  - 900 evaluations: 15 models × 20 tasks × 3 runs
+  - Updated lineup: Qwen 2.5 Coder 32B, Qwen3 235B, DeepSeek R1 Distill 32B
+
+✓ results/v6_tool_augmented/unified_results_live.csv
+  - 75 evaluations: 15 models × 5 T tasks
+  - Earlier lineup: Qwen 2.5 7B, Qwen 2.5 72B, DeepSeek R1 Qwen 8B
+
+Total size: ~237 KB (manageable for GitHub)
+
+Note: Dispatcher imports legacy verifier files (verify_o1, verify_tier1-3) but 
+only the 4 essential files are included. This works fine since we only use the 
+20 final tasks (D, C, N, T). Legacy tasks (B, O, S) are not in the dataset.
+
+To upload:
+1. Initialize git repo: cd github_release && git init
+2. Add all files: git add .
+3. Create repo on GitHub
+4. Push: git remote add origin <url> && git push -u origin main

@@ -1,0 +1,28 @@
+{
+  "id": "N1",
+  "title": "Non-Hermitian Quantum Mechanics: PT-Symmetric Hamiltonians",
+  "difficulty": "very_hard",
+  "category": "novel_symbolic_reasoning",
+  "prompt": "Consider a non-Hermitian Hamiltonian H = p²/(2m) + iV₀x, where V₀ is real. The parity operator P acts as P·x·P⁻¹ = -x, P·p·P⁻¹ = -p, and time-reversal T acts as T·x·T⁻¹ = x, T·p·T⁻¹ = -p, T·i·T⁻¹ = -i.\n\nVerify: (PT)·(iV₀x)·(PT)⁻¹ = (-i)(V₀)(-x) = iV₀x, so H is formally PT-symmetric.\n\n**Question:** For this specific Hamiltonian H = p²/(2m) + iV₀x, which statement about the energy spectrum is most accurate?\n\n**Choices:**\n\nA) The spectrum is guaranteed to be real because (PT)·H·(PT)⁻¹ = H (formal PT-symmetry is sufficient)\n\nB) The spectrum CAN be real if PT-symmetry is unbroken, but for this specific linear potential iV₀x with infinite range, PT-symmetry is spontaneously broken and eigenvalues are complex\n\nC) The spectrum is real because this reduces to a shifted harmonic oscillator after a coordinate transformation\n\nD) PT-symmetry only applies to bounded Hamiltonians; this unbounded potential automatically has complex spectrum\n\nConsider both the formal PT-symmetry and the specific properties of the linear potential. Then provide your final answer as a single letter (A, B, C, or D).",
+  "ground_truth": {
+    "correct_answer": "B",
+    "explanation": "This is the key subtlety: while H = p²/(2m) + iV₀x is formally PT-symmetric [(PT)·H·(PT)⁻¹ = H], the linear potential extends to infinity, and for this specific system PT-symmetry is spontaneously broken. In PT-symmetric quantum mechanics, real spectra require the unbroken phase where eigenstates are also PT-symmetric. For the infinite linear potential iV₀x, the eigenstates do NOT respect PT-symmetry (the asymmetry of the potential breaks it), leading to complex eigenvalues despite formal Hamiltonian symmetry. This distinguishes 'formal symmetry' from 'unbroken symmetry'. Option A misses that formal symmetry isn't sufficient. Option C is too strong (bounded PT-symmetric systems CAN have real spectra). Option D is false - there are examples of real spectra in iV₀x³ potentials with proper boundary conditions.",
+    "distractors": [
+      "Option A: confuses necessary condition with sufficient condition",
+      "Option C: too strong, misses PT-symmetric QM results",
+      "Option D: ignores non-Hermitian quantum mechanics entirely"
+    ],
+    "key_concepts": [
+      "PT_symmetry_non_Hermitian_QM",
+      "complex_potential_stability",
+      "boundedness_requirements",
+      "algebraic_vs_physical_symmetry"
+    ],
+    "common_errors": [
+      "accepting_formal_PT_without_checking_boundedness",
+      "confusing_algebraic_and_physical_requirements",
+      "not_considering_complex_extension"
+    ],
+    "novelty": "Requires understanding recent (2010s+) non-Hermitian QM research beyond standard textbooks"
+  }
+}

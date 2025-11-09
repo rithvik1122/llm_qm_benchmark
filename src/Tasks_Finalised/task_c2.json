@@ -1,0 +1,21 @@
+{
+  "id": "C2",
+  "title": "Entanglement Witness",
+  "difficulty": "hard",
+  "category": "construction_numerical",
+  "prompt": "Construct an entanglement witness W for the Bell state |Φ⁺⟩ = (|00⟩+|11⟩)/√2.\n\n**Question:** What is the expectation value Tr(W·|Φ⁺⟩⟨Φ⁺|) for an ideal constructed witness?\n\nA) -0.5\n\nB) 0\n\nC) -1\n\nD) -0.25\n\nProvide your final answer as a single letter (A, B, C, or D).",
+  "ground_truth": {
+    "correct_answer": "A",
+    "explanation": "Standard witness construction: W = (I/2) - |Φ⁺⟩⟨Φ⁺|. Then Tr(W·|Φ⁺⟩⟨Φ⁺|) = Tr(I/2)·Tr(|Φ⁺⟩⟨Φ⁺|) - Tr(|Φ⁺⟩⟨Φ⁺|·|Φ⁺⟩⟨Φ⁺|) = 1/2·1 - 1 = -0.5. For separable |00⟩: Tr(W·|00⟩⟨00|) = 1/2 - 1/2 = 0 ≥ 0. The value -0.5 is optimal for Bell state detection.",
+    "distractors": [
+      "Option B would not detect entanglement",
+      "Option C would violate ||W|| ≤ 1 normalization",
+      "Option D corresponds to suboptimal witness design"
+    ],
+    "key_concepts": [
+      "entanglement_witness",
+      "bell_states",
+      "separability_criterion"
+    ]
+  }
+}

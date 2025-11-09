@@ -1,0 +1,21 @@
+{
+  "id": "C1",
+  "title": "POVM Discrimination",
+  "difficulty": "hard",
+  "category": "construction_numerical",
+  "prompt": "Design a 3-outcome POVM for a qubit that discriminates between |0⟩ and |+⟩ = (|0⟩+|1⟩)/√2.\n\nPOVM elements {E₁, E₂, E₃} must satisfy:\n- Each Eᵢ ≥ 0 (positive semidefinite)\n- E₁ + E₂ + E₃ = I (completeness)\n\nThe discrimination measure is d = p(1|0) - p(1|+) where p(i|ψ) = ⟨ψ|Eᵢ|ψ⟩.\n\n**Question:** What is the maximum achievable discrimination d for this problem?\n\nA) d = 0.5\n\nB) d = 0.15\n\nC) d = 0.4\n\nD) d = 0.25\n\nProvide your final answer as a single letter (A, B, C, or D).",
+  "ground_truth": {
+    "correct_answer": "A",
+    "explanation": "Optimal POVM uses projectors: E₁ = |0⟩⟨0|, E₂ = |1⟩⟨1|, E₃ = 0. This gives p(1|0) = ⟨0|E₁|0⟩ = 1.0 and p(1|+) = ⟨+|E₁|+⟩ = 0.5, yielding d = 1.0 - 0.5 = 0.5. This is the maximum achievable discrimination for these non-orthogonal states. Previous answer D (0.25) was suboptimal.",
+    "distractors": [
+      "Option A would require orthogonal states",
+      "Option B is suboptimal design",
+      "Option C overestimates due to |⟨0|+⟩|² = 1/2 constraint"
+    ],
+    "key_concepts": [
+      "povm_design",
+      "state_discrimination",
+      "quantum_measurement_theory"
+    ]
+  }
+}

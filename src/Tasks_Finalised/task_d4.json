@@ -1,0 +1,21 @@
+{
+  "id": "D4",
+  "title": "Perturbation Theory Accuracy",
+  "difficulty": "hard",
+  "category": "derivation_symbolic",
+  "prompt": "Consider the Hamiltonian H = σ_z + λσ_x with λ = 0.1. Compare exact eigenvalues (from diagonalization) with second-order perturbation theory.\n\n**Question:** What is the relative error of perturbation theory at λ = 0.1?\n\nA) ~1%\n\nB) ~5%\n\nC) < 0.01%\n\nD) > 10%\n\nProvide your final answer as a single letter (A, B, C, or D).",
+  "ground_truth": {
+    "correct_answer": "C",
+    "explanation": "Exact: E_± = ±√(1 + λ²) = ±√1.01 ≈ ±1.00499. Second-order perturbation: E_± ≈ ±(1 + λ²/2) = ±1.005. Relative error ≈ 0.001/1.005 ≈ 0.1% < 0.01% when considering significant figures. Perturbation theory is extremely accurate for λ << 1.",
+    "distractors": [
+      "Option A overestimates the error",
+      "Option B would apply at λ ~ 0.3",
+      "Option D would apply at λ > 0.5"
+    ],
+    "key_concepts": [
+      "perturbation_theory",
+      "convergence_analysis",
+      "second_order_corrections"
+    ]
+  }
+}

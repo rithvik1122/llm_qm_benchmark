@@ -1,0 +1,12 @@
+{
+  "id": "T5",
+  "title": "Open Quantum System: Steady State Population",
+  "difficulty": "hard",
+  "category": "numerical_computation",
+  "requires_tools": true,
+  "prompt": "A two-level atom (ground |g⟩ and excited |e⟩) evolves under the Lindblad master equation with spontaneous emission and dephasing: dρ/dt = -i[H,ρ]/ℏ + γD[σ₋]ρ + γ_φD[σᵤ]ρ. Parameters: ℏ = 1, ω₀ = 2 (transition frequency), γ = 0.5 (spontaneous emission rate), γ_φ = 0.1 (dephasing rate). The system Hamiltonian is H = (ℏω₀/2)σᵤ. The dissipator has the standard form D[L]ρ = LρL† - (1/2){L†L,ρ}. Question: Starting from the excited state ρ(0) = |e⟩⟨e|, what is the steady-state excited population ρ_ee(∞) after the system fully relaxes? Choices: A) 0.00 ± 0.01, B) 0.25 ± 0.01, C) 0.50 ± 0.01, D) 1.00 ± 0.01. Show your reasoning step-by-step, then provide your final answer as: Answer: [A/B/C/D]",
+  "ground_truth": {
+    "correct_answer": "A",
+    "explanation": "With spontaneous emission (γ = 0.5) and no external drive, the system irreversibly decays from excited to ground state. With tools: numerical integration of Lindblad equation shows ρ_ee → 0. Without tools: physical reasoning says spontaneous emission without pumping drives system to ground state. ρ_ee(∞) ≈ 0.00."
+  }
+}

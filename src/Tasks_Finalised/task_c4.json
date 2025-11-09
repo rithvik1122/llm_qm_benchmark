@@ -1,0 +1,21 @@
+{
+  "id": "C4",
+  "title": "Variational Ansatz Design",
+  "difficulty": "hard",
+  "category": "construction_numerical",
+  "prompt": "Design a parameterized quantum circuit (variational ansatz) that can represent any single-qubit pure state on the Bloch sphere.\n\n**Question:** What is the minimum number of parameters required for full Bloch sphere coverage?\n\nA) 2\n\nB) 3\n\nC) 4\n\nD) 5\n\nProvide your final answer as a single letter (A, B, C, or D).",
+  "ground_truth": {
+    "correct_answer": "A or B",
+    "explanation": "AMBIGUOUS QUESTION - Both answers are valid: A) 2 parameters (e.g., Rz(φ)Ry(θ)|0⟩) are mathematically sufficient to reach any pure state from |0⟩. The third parameter in Euler decomposition (Ry(α)Rx(β)Ry(γ)) only adds a global phase when starting from |0⟩. B) 3 parameters is the standard convention for arbitrary single-qubit unitaries (Euler angles). Most models correctly interpreted 'minimum' as 2, but the standard convention is 3.",
+    "distractors": [
+      "Option A cannot reach all states (only 2D surface)",
+      "Option C adds unnecessary parameter",
+      "Option D is wasteful for single qubit"
+    ],
+    "key_concepts": [
+      "variational_ansatz",
+      "euler_angles",
+      "bloch_sphere_coverage"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "C3",
+  "title": "Quantum Error Correction",
+  "difficulty": "hard",
+  "category": "construction_numerical",
+  "prompt": "Design a 3-qubit quantum error correction code that protects against any single bit-flip (X) error.\n\nRequirements:\n- Encode logical states |0⟩_L and |1⟩_L using 3 physical qubits\n- Detect and correct X₁, X₂, or X₃ (bit-flip on qubit 1, 2, or 3)\n- Use syndrome measurements to identify error location\n\n**Question:** How many distinct syndrome measurement outcomes are needed to distinguish between \"no error\" and the three possible single-qubit errors?\n\nA) 2\n\nB) 3\n\nC) 4\n\nD) 8\n\nProvide your final answer as a single letter (A, B, C, or D).",
+  "ground_truth": {
+    "correct_answer": "C",
+    "explanation": "Need to distinguish 4 cases: {no error, X₁, X₂, X₃}. This requires 4 distinct syndrome outcomes. Standard 3-qubit code uses 2 syndrome bits (s₁, s₂) giving 2² = 4 syndromes: (0,0)→no error, (1,0)→X₁, (1,1)→X₂, (0,1)→X₃. Encoding is |0⟩_L = |000⟩, |1⟩_L = |111⟩. Syndrome measurements are Z₁Z₂ and Z₂Z₃.",
+    "distractors": [
+      "Option A cannot distinguish 4 cases with 2 outcomes",
+      "Option B conflates 'number of syndromes' with 'number of errors'",
+      "Option D would be full tomography, not error correction"
+    ],
+    "key_concepts": [
+      "qec_syndromes",
+      "bit_flip_code",
+      "stabilizer_measurements"
+    ]
+  }
+}

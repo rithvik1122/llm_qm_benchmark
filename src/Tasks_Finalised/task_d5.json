@@ -1,0 +1,20 @@
+{
+  "id": "D5",
+  "title": "Entropy Maximization",
+  "difficulty": "hard",
+  "category": "derivation_symbolic",
+  "prompt": "Consider the density matrix ρ = p|0⟩⟨0| + (1-p)|1⟩⟨1| for a qubit, where p ∈ [0,1]. The von Neumann entropy is S(ρ) = -Tr(ρ log ρ).\n\n**Question:** At what value of p is the entropy S(ρ) maximized?\n\nA) p = 0\n\nB) p = 1/2\n\nC) p = 1\n\nD) p = 1/√2\n\nProvide your final answer as a single letter (A, B, C, or D).",
+  "ground_truth": {
+    "correct_answer": "B",
+    "explanation": "S(ρ) = -p log(p) - (1-p) log(1-p). Taking derivative: dS/dp = -log(p) - 1 + log(1-p) + 1 = log((1-p)/p). Setting to zero: (1-p)/p = 1 → p = 1/2. This gives S_max = log 2, the entropy of a maximally mixed state. Pure states (p=0 or p=1) have S=0.",
+    "distractors": [
+      "Option A/C are pure states with zero entropy",
+      "Option D confuses probability p with quantum amplitude"
+    ],
+    "key_concepts": [
+      "von_neumann_entropy",
+      "maximally_mixed_state",
+      "optimization"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "D2",
+  "title": "Uncertainty Relations for Parameterized States",
+  "difficulty": "hard",
+  "category": "derivation_symbolic",
+  "prompt": "Consider the quantum state |ψ⟩ = cos(α/2)|↑⟩ + sin(α/2)|↓⟩ where |↑⟩ and |↓⟩ are eigenstates of σ_z.\n\n**Question:** What is the uncertainty Δσ_y for this state?\n\nA) |sin(α)|\n\nB) |cos(α)|\n\nC) √(1 - cos²(α))\n\nD) 1\n\nProvide your final answer as a single letter (A, B, C, or D).",
+  "ground_truth": {
+    "correct_answer": "D",
+    "explanation": "For any qubit state, σ_y² = I, so ⟨σ_y²⟩ = 1 always. Since ⟨σ_y⟩² ≤ 1, we have Δσ_y = √(⟨σ_y²⟩ - ⟨σ_y⟩²) ≤ 1. For the given state: ⟨σ_y⟩ = 0 by symmetry, so Δσ_y = √1 = 1 (constant for all α). This tests whether models derive correctly rather than following incorrect patterns.",
+    "distractors": [
+      "Option A would be ⟨σ_x⟩ for this state",
+      "Option B is |⟨σ_z⟩|",
+      "Option C is algebraically equivalent to |sin(α)| but still wrong"
+    ],
+    "key_concepts": [
+      "uncertainty_relations",
+      "expectation_values",
+      "Pauli_matrix_properties"
+    ]
+  }
+}
